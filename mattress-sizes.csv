@@ -1,0 +1,7 @@
+size,width_in,length_in,area_sq_in,width_per_person_two_sleepers_in,min_room_width_ft,min_room_length_ft
+Twin,38,75,2850,,8,9
+Twin XL,38,80,3040,,8,9
+Full,54,75,4050,27.0,9,9
+Queen,60,80,4800,30.0,9,9
+King,76,80,6080,38.0,11,9
+California King,72,84,6048,36.0,10,9
